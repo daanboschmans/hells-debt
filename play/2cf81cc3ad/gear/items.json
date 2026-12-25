@@ -1,0 +1,1060 @@
+{
+ "items": [
+  {
+   "id": "sabre_house",
+   "slot": "weapon",
+   "style": "sabre",
+   "name": "House Sabre",
+   "line": "Every debtor gets one.",
+   "does": "Quick cuts, no tricks.",
+   "start": true,
+   "deed": null,
+   "ranks": 3,
+   "stats": {
+    "damage": 1.0,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [],
+   "rank3": {
+    "does": "Every fourth cut in a row hits twice.",
+    "rules": [
+     {
+      "rule": "every_nth_attack",
+      "n": 4,
+      "do": "repeat",
+      "delay": 0.12
+     }
+    ]
+   },
+   "mesh": "Weapon_Sabre"
+  },
+  {
+   "id": "sabre_cleaver",
+   "slot": "weapon",
+   "style": "sabre",
+   "name": "Butcher's Cleaver",
+   "line": "He will not be needing it.",
+   "does": "Slow, heavy cuts. Every third one sweeps all the way around you.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Butcher with a sabre",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "exe_butcher",
+     "style": "sabre"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 1.35,
+    "rate": 0.8,
+    "reach": 1.0
+   },
+   "rules": [
+    {
+     "rule": "every_nth_attack",
+     "n": 3,
+     "do": "circle",
+     "radius": 240
+    }
+   ],
+   "rank3": {
+    "does": "The sweep also pushes enemies back.",
+    "rules": [
+     {
+      "rule": "circle_push",
+      "distance": 180
+     }
+    ]
+   },
+   "mesh": "wpn_sabre_cleaver",
+   "found": 150
+  },
+  {
+   "id": "sabre_sister",
+   "slot": "weapon",
+   "style": "sabre",
+   "name": "The Red Sister",
+   "line": "One of the Twins left it in the sand.",
+   "does": "Long reach, light cuts. A perfect ward turns your next cut into a thrust that goes through everyone in line.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Twins",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "boss_twins"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 0.85,
+    "rate": 1.1,
+    "reach": 1.25
+   },
+   "rules": [
+    {
+     "rule": "after_perfect_ward",
+     "do": "thrust",
+     "damage": 2.5,
+     "length": 420,
+     "within": 1.5
+    }
+   ],
+   "rank3": {
+    "does": "A thrust that kills readies the next one.",
+    "rules": [
+     {
+      "rule": "thrust_chain"
+     }
+    ]
+   },
+   "mesh": "wpn_sabre_sister"
+  },
+  {
+   "id": "great_house",
+   "slot": "weapon",
+   "style": "greatsword",
+   "name": "House Great Sword",
+   "line": "Heavier than your debt.",
+   "does": "Wide, slow swings.",
+   "start": true,
+   "deed": null,
+   "ranks": 3,
+   "stats": {
+    "damage": 1.0,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [],
+   "rank3": {
+    "does": "You cannot be interrupted during a swing.",
+    "rules": [
+     {
+      "rule": "steady_swing"
+     }
+    ]
+   },
+   "mesh": "Weapon_Greatsword"
+  },
+  {
+   "id": "great_jaw",
+   "slot": "weapon",
+   "style": "greatsword",
+   "name": "Jawbreaker",
+   "line": "Part of the gate. The teeth are his.",
+   "does": "Enemies you stagger stay down more than a second longer.",
+   "start": false,
+   "deed": {
+    "text": "Stop a charger mid-charge with a release",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "hound_charger",
+     "by": "release",
+     "state": "charging"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 1.1,
+    "rate": 0.9,
+    "reach": 1.0
+   },
+   "rules": [
+    {
+     "rule": "stagger_longer",
+     "time": 1.2
+    }
+   ],
+   "rank3": {
+    "does": "Your hits on a staggered enemy count half again as much.",
+    "rules": [
+     {
+      "rule": "staggered_damage",
+      "damage": 1.5
+     }
+    ]
+   },
+   "mesh": "wpn_great_jaw",
+   "found": 120
+  },
+  {
+   "id": "great_axe",
+   "slot": "weapon",
+   "style": "greatsword",
+   "name": "The Last Word",
+   "line": "It has ended a lot of conversations.",
+   "does": "Every enemy a swing hits fills your charge a little. Best in a crowd.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Headsman with a great sword",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "exe_headsman",
+     "style": "greatsword"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 0.95,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [
+    {
+     "rule": "hit_charge",
+     "charge": 0.04
+    }
+   ],
+   "rank3": {
+    "does": "A full charge makes your next release a third wider.",
+    "rules": [
+     {
+      "rule": "full_release_size",
+      "size": 1.33
+     }
+    ]
+   },
+   "mesh": "wpn_great_axe",
+   "found": 150
+  },
+  {
+   "id": "pistols_house",
+   "slot": "weapon",
+   "style": "pistols",
+   "name": "House Pistols",
+   "line": "Loaded. Unlike the dice.",
+   "does": "Fast, straight shots.",
+   "start": true,
+   "deed": null,
+   "ranks": 3,
+   "stats": {
+    "damage": 1.0,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [],
+   "rank3": {
+    "does": "Standing still for half a second makes the next shot hit 60% harder.",
+    "rules": [
+     {
+      "rule": "still_shot",
+      "time": 0.5,
+      "damage": 1.6
+     }
+    ]
+   },
+   "mesh": "Weapon_Pistol"
+  },
+  {
+   "id": "pistols_snake",
+   "slot": "weapon",
+   "style": "pistols",
+   "name": "Snake Eyes",
+   "line": "Two barrels each. Bring them close.",
+   "does": "Five pellets in a fan. Brutal up close, useless far away.",
+   "start": false,
+   "deed": {
+    "text": "Kill two enemies with one pistol release",
+    "event": "release_kills",
+    "need": 2,
+    "scope": "best",
+    "where": {
+     "style": "pistols"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 0.36,
+    "rate": 0.8,
+    "reach": 0.45
+   },
+   "rules": [
+    {
+     "rule": "fan",
+     "pellets": 5,
+     "angle": 30
+    }
+   ],
+   "rank3": {
+    "does": "A kill up close reloads at once.",
+    "rules": [
+     {
+      "rule": "kill_reload",
+      "distance": 300
+     }
+    ]
+   },
+   "mesh": "wpn_pistol_snake",
+   "found": 90
+  },
+  {
+   "id": "pistols_quill",
+   "slot": "weapon",
+   "style": "pistols",
+   "name": "The Quills",
+   "line": "Long, thin, and they do not stop.",
+   "does": "Slower shots that go through everyone in line.",
+   "start": false,
+   "deed": {
+    "text": "Absorb 10 quill shots in one run",
+    "event": "absorb",
+    "need": 10,
+    "scope": "run",
+    "where": {
+     "enemy": "hound_quill"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 1.25,
+    "rate": 0.72,
+    "reach": 1.2
+   },
+   "rules": [
+    {
+     "rule": "pierce"
+    }
+   ],
+   "rank3": {
+    "does": "Each enemy a shot passes makes it hit 25% harder.",
+    "rules": [
+     {
+      "rule": "pierce_grow",
+      "damage": 1.25
+     }
+    ]
+   },
+   "mesh": "wpn_pistol_quill",
+   "found": 120
+  },
+  {
+   "id": "fire_house",
+   "slot": "weapon",
+   "style": "warlock",
+   "name": "House Flame",
+   "line": "It answers to whoever pays.",
+   "does": "Throws fire, sweeps up close.",
+   "start": true,
+   "deed": null,
+   "ranks": 3,
+   "stats": {
+    "damage": 1.0,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [],
+   "rank3": {
+    "does": "Enemies you hit keep burning for 2 seconds.",
+    "rules": [
+     {
+      "rule": "burn",
+      "time": 2.0,
+      "damage": 0.15
+     }
+    ]
+   },
+   "mesh": "Glow_Fire"
+  },
+  {
+   "id": "fire_lantern",
+   "slot": "weapon",
+   "style": "warlock",
+   "name": "Jailer's Lantern",
+   "line": "Something in there is still awake.",
+   "does": "Your fire leaves a burning patch where it lands.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Jailer with fire",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "exe_jailer",
+     "style": "warlock"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 0.85,
+    "rate": 1.0,
+    "reach": 1.0
+   },
+   "rules": [
+    {
+     "rule": "burning_ground",
+     "time": 2.5,
+     "radius": 150,
+     "damage": 0.12,
+     "every": 0.5,
+     "most": 3
+    }
+   ],
+   "rank3": {
+    "does": "Patches slow whoever walks through.",
+    "rules": [
+     {
+      "rule": "ground_slow",
+      "speed": 0.65
+     }
+    ]
+   },
+   "mesh": "wpn_fire_lantern",
+   "found": 150
+  },
+  {
+   "id": "fire_skulls",
+   "slot": "weapon",
+   "style": "warlock",
+   "name": "Two Minds",
+   "line": "Both heads still want to bite.",
+   "does": "Throws two smaller flames that turn towards the nearest enemies.",
+   "start": false,
+   "deed": {
+    "text": "Beat three two-headed hounds in one run",
+    "event": "kill",
+    "need": 3,
+    "scope": "run",
+    "where": {
+     "enemy": "hound_twohead"
+    }
+   },
+   "ranks": 3,
+   "stats": {
+    "damage": 0.7,
+    "rate": 0.95,
+    "reach": 1.0
+   },
+   "rules": [
+    {
+     "rule": "twin_shot",
+     "count": 2,
+     "turn": 140
+    }
+   ],
+   "rank3": {
+    "does": "If both flames hit the same enemy, he staggers.",
+    "rules": [
+     {
+      "rule": "twin_stagger",
+      "time": 0.4
+     }
+    ]
+   },
+   "mesh": "wpn_fire_skulls",
+   "found": 120
+  },
+  {
+   "id": "hat_house",
+   "slot": "hat",
+   "style": "any",
+   "name": "House Hat",
+   "line": "The horned spade says who owns you.",
+   "does": "Nothing. It just looks good.",
+   "start": true,
+   "deed": null,
+   "ranks": 0,
+   "stats": {},
+   "rules": [],
+   "rank3": null,
+   "mesh": "Hat"
+  },
+  {
+   "id": "hat_hound",
+   "slot": "hat",
+   "style": "any",
+   "name": "Hound's Head",
+   "line": "It still looks hungry.",
+   "does": "After a dodge, your next attack hits 50% harder.",
+   "start": false,
+   "deed": {
+    "text": "Clear a wave of hounds without being hit",
+    "event": "wave_clean",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "kind": "hounds"
+    }
+   },
+   "ranks": 0,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "after_dodge",
+     "do": "damage",
+     "damage": 1.5,
+     "within": 1.2
+    }
+   ],
+   "rank3": null,
+   "mesh": "hat_hound",
+   "found": 90
+  },
+  {
+   "id": "hat_warden",
+   "slot": "hat",
+   "style": "any",
+   "name": "Warden's Cap",
+   "line": "Someone has to keep order.",
+   "does": "For 2 seconds after you absorb an attack you move 20% faster.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Jailer",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "exe_jailer"
+    }
+   },
+   "ranks": 0,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "after_absorb_speed",
+     "speed": 1.2,
+     "time": 2.0
+    }
+   ],
+   "rank3": null,
+   "mesh": "hat_warden",
+   "found": 120
+  },
+  {
+   "id": "hat_hood",
+   "slot": "hat",
+   "style": "any",
+   "name": "Last Rites",
+   "line": "He wore it for the ones he liked.",
+   "does": "Your release finishes off anyone below 15% health. Not bosses.",
+   "start": false,
+   "deed": {
+    "text": "Beat all four executioners",
+    "event": "kill_kinds",
+    "need": 4,
+    "scope": "total",
+    "where": {
+     "kind": "executioners"
+    }
+   },
+   "ranks": 0,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "release_execute",
+     "below": 0.15
+    }
+   ],
+   "rank3": null,
+   "mesh": "hat_hood"
+  },
+  {
+   "id": "hat_horns",
+   "slot": "hat",
+   "style": "any",
+   "name": "The Bull",
+   "line": "Taken from the front.",
+   "does": "Perfect wards give half again as much charge.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Brute with a release",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "exe_brute",
+     "by": "release"
+    }
+   },
+   "ranks": 0,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "perfect_ward_charge",
+     "charge": 1.5
+    }
+   ],
+   "rank3": null,
+   "mesh": "hat_horns",
+   "found": 150
+  },
+  {
+   "id": "hat_crown",
+   "slot": "hat",
+   "style": "any",
+   "name": "House Always Loses",
+   "line": "You took it off his head.",
+   "does": "Start every run with one free pull at the perk machine.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Dealer",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "boss_dealer"
+    }
+   },
+   "ranks": 0,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "start_spin",
+     "count": 1
+    }
+   ],
+   "rank3": null,
+   "mesh": "hat_dealer"
+  },
+  {
+   "id": "coat_house",
+   "slot": "coat",
+   "style": "any",
+   "name": "House Coat",
+   "line": "Good cloth. Bad contract.",
+   "does": "Plain, and yours.",
+   "start": true,
+   "deed": null,
+   "ranks": 3,
+   "stats": {},
+   "rules": [],
+   "rank3": null,
+   "mesh": null
+  },
+  {
+   "id": "coat_hide",
+   "slot": "coat",
+   "style": "any",
+   "name": "Quill Mantle",
+   "line": "Do not hug him.",
+   "does": "Strikes you absorb heal you a little.",
+   "start": false,
+   "deed": {
+    "text": "Beat 60 hounds",
+    "event": "kill",
+    "need": 60,
+    "scope": "total",
+    "where": {
+     "kind": "hounds"
+    }
+   },
+   "ranks": 3,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "absorb_heal",
+     "attack": "strike",
+     "heal": 0.02
+    }
+   ],
+   "rank3": null,
+   "mesh": "coat_hide",
+   "found": 150
+  },
+  {
+   "id": "coat_iron",
+   "slot": "coat",
+   "style": "any",
+   "name": "Charger's Plate",
+   "line": "It stopped him feeling anything.",
+   "does": "The first hit in every wave does half damage, and whoever dealt it gets hurt too.",
+   "start": false,
+   "deed": {
+    "text": "Beat 10 chargers",
+    "event": "kill",
+    "need": 10,
+    "scope": "total",
+    "where": {
+     "enemy": "hound_charger"
+    }
+   },
+   "ranks": 3,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "first_hit",
+     "damage": 0.5,
+     "back": 1.0
+    }
+   ],
+   "rank3": null,
+   "mesh": "coat_iron",
+   "found": 120
+  },
+  {
+   "id": "coat_slot",
+   "slot": "coat",
+   "style": "any",
+   "name": "Jackpot",
+   "line": "Paid out in full.",
+   "does": "You keep your charge between waves, and start each wave with at least a quarter.",
+   "start": false,
+   "deed": {
+    "text": "Beat the Slot Machine",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "boss_slot"
+    }
+   },
+   "ranks": 3,
+   "stats": {},
+   "rules": [
+    {
+     "rule": "keep_charge",
+     "start": 0.25
+    }
+   ],
+   "rank3": null,
+   "mesh": "coat_slot"
+  }
+ ],
+ "looks": [
+  {
+   "id": "col_house",
+   "kind": "colours",
+   "name": "House Colours",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {}
+  },
+  {
+   "id": "col_ash",
+   "kind": "colours",
+   "name": "Ash and Blood",
+   "start": false,
+   "deed": null,
+   "price": 40,
+   "paints": {
+    "1": "14141c 26262f 3c3b47 57555f 7d7a80 a8a3a2",
+    "6": "14141c 26262f 3c3b47 57555f 7d7a80 a8a3a2"
+   }
+  },
+  {
+   "id": "col_oxblood",
+   "kind": "colours",
+   "name": "Oxblood",
+   "start": false,
+   "deed": null,
+   "price": 40,
+   "paints": {
+    "1": "22070f 450d1a 70142a 9c2230 c43e40 e8806a",
+    "3": "120d16 241c2b 3a3040 574a5c 7d6d7e b0a0aa",
+    "6": "1c060c 380b16 5a1122 80202c a83c40 d87c68"
+   }
+  },
+  {
+   "id": "col_ivory",
+   "kind": "colours",
+   "name": "Bone White",
+   "start": false,
+   "deed": null,
+   "price": 90,
+   "paints": {
+    "1": "5c4450 8a6c6a b89a86 dcc3a2 f0dfc0 fff4dc",
+    "6": "5c4450 8a6c6a b89a86 dcc3a2 f0dfc0 fff4dc"
+   }
+  },
+  {
+   "id": "col_moss",
+   "kind": "colours",
+   "name": "Old Money",
+   "start": false,
+   "deed": {
+    "text": "Hold 1000 chips at once",
+    "event": "chips_held",
+    "need": 1000,
+    "scope": "best",
+    "where": {}
+   },
+   "price": 0,
+   "paints": {
+    "1": "0c1c1c 143230 1c4c42 2c6c56 4f9470 8cc498",
+    "3": "5a3010 8a5018 b87a24 dca03c f2c666 fde8a8",
+    "6": "0a1616 12282a 1a3c38 28564a 467a60 7cae88"
+   }
+  },
+  {
+   "id": "col_silver",
+   "kind": "colours",
+   "name": "Night Shift",
+   "start": false,
+   "deed": {
+    "text": "Clear 12 rooms",
+    "event": "room_clear",
+    "need": 12,
+    "scope": "total",
+    "where": {}
+   },
+   "price": 0,
+   "paints": {
+    "1": "1a2036 2c3654 465278 6a789c 98a6c0 ccd6e2",
+    "2": "4a4658 74708a a09cb0 c6c2ce e4e0e6 fffaf4",
+    "3": "0e1a4a 162a74 2442a4 3c64cc 6c92e8 b0c8fa",
+    "6": "141828 222a42 36405c 525e7c 7a88a0 b0bccc",
+    "7": "4a4658 74708a a09cb0 c6c2ce e4e0e6 fffaf4"
+   }
+  },
+  {
+   "id": "col_tan",
+   "kind": "colours",
+   "name": "Long Road",
+   "start": false,
+   "deed": null,
+   "price": 90,
+   "paints": {
+    "1": "2c1610 4c2818 744024 9c5e36 c4865a e8b48c",
+    "3": "0c2a30 144448 206468 34868a 5cacaa a0d8d0",
+    "6": "2c1610 4c2818 6c3c22 8c5432 b07850 dcac84"
+   }
+  },
+  {
+   "id": "col_dealer",
+   "kind": "colours",
+   "name": "Dealer's Choice",
+   "start": false,
+   "deed": {
+    "text": "Beat the Dealer without cheating",
+    "event": "kill",
+    "need": 1,
+    "scope": "total",
+    "where": {
+     "enemy": "boss_dealer",
+     "cheats": "0"
+    }
+   },
+   "price": 0,
+   "paints": {
+    "1": "1c0820 360e3c 541458 7a2478 a4489c d48ccc",
+    "3": "0a2c1c 10482c 186a3e 2a8e54 56b478 a0dca8",
+    "6": "100814 1e1026 30193a 462a52 684a74 9c80a4"
+   }
+  },
+  {
+   "id": "hair_white",
+   "kind": "hair",
+   "name": "White",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {}
+  },
+  {
+   "id": "hair_grey",
+   "kind": "hair",
+   "name": "Iron grey",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "4": "2c2a36 4a4654 6c6672 918a92 b8b0b2 e0d8d2"
+   }
+  },
+  {
+   "id": "hair_black",
+   "kind": "hair",
+   "name": "Black",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "4": "0c0a12 181420 2a2432 423a4a 645a68 988c94"
+   }
+  },
+  {
+   "id": "hair_brown",
+   "kind": "hair",
+   "name": "Brown",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "4": "1e0e0c 3a1e16 5e3422 865234 b07a50 dcae7c"
+   }
+  },
+  {
+   "id": "hair_red",
+   "kind": "hair",
+   "name": "Red",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "4": "340c08 621a0e 942e14 c44c1c e67c38 fcb870"
+   }
+  },
+  {
+   "id": "hair_blond",
+   "kind": "hair",
+   "name": "Blond",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "4": "5a3418 8a5a26 b98638 dcb05a f2d488 fff2c4"
+   }
+  },
+  {
+   "id": "skin_house",
+   "kind": "skin",
+   "name": "Weathered",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {}
+  },
+  {
+   "id": "skin_pale",
+   "kind": "skin",
+   "name": "Pale",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "5": "5c3038 94585a c88878 ecb498 fcd8bc fff0dc"
+   }
+  },
+  {
+   "id": "skin_brown",
+   "kind": "skin",
+   "name": "Brown",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "5": "220e0c 44201a 6e3a28 96583a be8258 e4b488"
+   }
+  },
+  {
+   "id": "skin_dark",
+   "kind": "skin",
+   "name": "Dark",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {
+    "5": "140a0c 2a1614 48281f 6a402e 946248 c89a78"
+   }
+  },
+  {
+   "id": "skin_red",
+   "kind": "skin",
+   "name": "Half demon",
+   "start": false,
+   "deed": {
+    "text": "Beat 100 enemies",
+    "event": "kill",
+    "need": 100,
+    "scope": "total",
+    "where": {}
+   },
+   "price": 0,
+   "paints": {
+    "5": "28060e 560e1a 8a1a24 bc2e30 e25a48 ff9c7c"
+   }
+  },
+  {
+   "id": "fin_house",
+   "kind": "finish",
+   "name": "As forged",
+   "start": true,
+   "deed": null,
+   "price": 0,
+   "paints": {}
+  },
+  {
+   "id": "fin_black",
+   "kind": "finish",
+   "name": "Blackened",
+   "start": false,
+   "deed": null,
+   "price": 70,
+   "paints": {
+    "8": "0e0c14 1c1824 2e2838 463e52 6a6078 a498b0",
+    "7": "2a2632 443e4e 625a6c 847a8c aca2b0 dcd4da"
+   }
+  },
+  {
+   "id": "fin_blood",
+   "kind": "finish",
+   "name": "Never cleaned",
+   "start": false,
+   "deed": {
+    "text": "Beat 50 enemies with one weapon",
+    "event": "kill_weapon",
+    "need": 50,
+    "scope": "best",
+    "where": {}
+   },
+   "price": 0,
+   "paints": {
+    "8": "2c0a12 54121e 7c1e2a a0525a c49a9c ecdcd8",
+    "7": "2a2632 443e4e 625a6c 847a8c aca2b0 dcd4da"
+   }
+  },
+  {
+   "id": "fin_gold",
+   "kind": "finish",
+   "name": "Solid gold",
+   "start": false,
+   "deed": {
+    "text": "Bring any weapon to rank 3",
+    "event": "rank",
+    "need": 3,
+    "scope": "best",
+    "where": {}
+   },
+   "price": 0,
+   "paints": {
+    "8": "7a3d18 b0621c db8c2a f0a93c f9c95c fff0b0",
+    "7": "4a4658 74708a a09cb0 c6c2ce e4e0e6 fffaf4"
+   }
+  }
+ ],
+ "ranks": {
+  "weapon": {
+   "per_rank": 0.1,
+   "cost": [
+    {
+     "chips": 60,
+     "trophies": 0
+    },
+    {
+     "chips": 180,
+     "trophies": 0
+    },
+    {
+     "chips": 400,
+     "trophies": 1
+    }
+   ]
+  },
+  "coat": {
+   "per_rank": 0.1,
+   "cost": [
+    {
+     "chips": 60,
+     "trophies": 0
+    },
+    {
+     "chips": 160,
+     "trophies": 0
+    },
+    {
+     "chips": 350,
+     "trophies": 1
+    }
+   ]
+  }
+ }
+}
