@@ -1,0 +1,1 @@
+import train from"./train.js";import ice from"./ice.js";import roof from"./roof.js";import garden from"./garden.js";import clock from"./clock.js";import chapel from"./chapel.js";import hotel from"./hotel.js";import cards from"./cards.js";export const NEW={train,ice,roof,garden,clock,chapel,hotel,cards};
