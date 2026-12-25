@@ -1,0 +1,1458 @@
+[
+{
+"who": "house",
+"id": "h_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"You owe the house. The house has been very patient."
+]
+},
+{
+"who": "house",
+"id": "h_first_death",
+"prio": 80,
+"once": true,
+"cond": [
+"visit=2",
+"result=lost"
+],
+"say": [
+"You died. The debt did not."
+]
+},
+{
+"who": "house",
+"id": "h_first_slot",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=slot"
+],
+"say": [
+"The machine is broken. They have put it where everyone can see it."
+]
+},
+{
+"who": "house",
+"id": "h_first_twins",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=twins"
+],
+"say": [
+"Two chairs stood empty tonight. Not for long."
+]
+},
+{
+"who": "house",
+"id": "h_first_dealer",
+"prio": 95,
+"once": true,
+"cond": [
+"killed=dealer"
+],
+"say": [
+"Nobody claps. They do not know if they are allowed to."
+]
+},
+{
+"who": "house",
+"id": "h_killed_slot",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=slot"
+],
+"say": [
+"It paid out. Not to you."
+]
+},
+{
+"who": "house",
+"id": "h_killed_twins",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=twins"
+],
+"say": [
+"One of them held you still."
+]
+},
+{
+"who": "house",
+"id": "h_killed_dealer",
+"prio": 70,
+"once": true,
+"cond": [
+"killer=dealer"
+],
+"say": [
+"He turned over the last card. You have seen it now."
+]
+},
+{
+"who": "house",
+"id": "h_early3",
+"prio": 40,
+"once": true,
+"cond": [
+"result=lost",
+"wave<=3",
+"streak>=3"
+],
+"say": [
+"They have stopped looking up when you fall."
+]
+},
+{
+"who": "house",
+"id": "h_early",
+"prio": 20,
+"once": false,
+"cond": [
+"result=lost",
+"wave<=3"
+],
+"say": [
+"The blood on the carpet is still warm."
+]
+},
+{
+"who": "house",
+"id": "h_record",
+"prio": 50,
+"once": false,
+"cond": [
+"result=lost",
+"record=1"
+],
+"say": [
+"Further than before. They noticed."
+]
+},
+{
+"who": "house",
+"id": "h_lost_a",
+"prio": 10,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"The lights come back before you do."
+]
+},
+{
+"who": "house",
+"id": "h_lost_b",
+"prio": 10,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"Someone has wiped the floor. They always do."
+]
+},
+{
+"who": "house",
+"id": "h_lost_c",
+"prio": 10,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"You wake on the carpet. You always wake on the carpet."
+]
+},
+{
+"who": "house",
+"id": "h_lost_d",
+"prio": 10,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"The music did not stop for you."
+]
+},
+{
+"who": "house",
+"id": "h_lost_e",
+"prio": 10,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"Dying is not a payment. You are back at the door."
+]
+},
+{
+"who": "house",
+"id": "h_won_a",
+"prio": 12,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"The doors open from the inside. Heads turn."
+]
+},
+{
+"who": "house",
+"id": "h_won_b",
+"prio": 12,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"You walk out. That is still rare."
+]
+},
+{
+"who": "house",
+"id": "h_left",
+"prio": 14,
+"once": false,
+"cond": [
+"result=left"
+],
+"say": [
+"You left while they were still betting. The purse is warm."
+]
+},
+{
+"who": "vesper",
+"id": "v_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"A blade for the living. Take the sabre. The last man barely used it.",
+"Bring it back, or be brought back with it."
+]
+},
+{
+"who": "vesper",
+"id": "v_second",
+"prio": 42,
+"once": true,
+"cond": [
+"visit=2"
+],
+"say": [
+"There you are. Your sabre got here before you did.",
+"It is always the same. First the weapon, then the owner."
+]
+},
+{
+"who": "vesper",
+"id": "v_new_great",
+"prio": 70,
+"once": true,
+"cond": [
+"weapon=greatsword",
+"result=lost"
+],
+"say": [
+"The great sword is slow. You were slower.",
+"Swing before they are ready, not after you are."
+]
+},
+{
+"who": "vesper",
+"id": "v_new_pistols",
+"prio": 70,
+"once": true,
+"cond": [
+"weapon=pistols",
+"result=lost"
+],
+"say": [
+"You kept your distance. Death walked the rest of the way."
+]
+},
+{
+"who": "vesper",
+"id": "v_new_warlock",
+"prio": 70,
+"once": true,
+"cond": [
+"weapon=warlock",
+"result=lost"
+],
+"say": [
+"That hood had a head in it when I bought it.",
+"The fire remembers. Let it do the thinking."
+]
+},
+{
+"who": "vesper",
+"id": "v_slot",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=slot"
+],
+"say": [
+"You broke the machine. I sold it its first tooth.",
+"Take your pick of the wall. Tonight I am proud, and it will pass."
+]
+},
+{
+"who": "vesper",
+"id": "v_twins",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=twins"
+],
+"say": [
+"Red wore my steel. Black wore it better.",
+"Both blades came back clean. Think about that."
+]
+},
+{
+"who": "vesper",
+"id": "v_dealer",
+"prio": 95,
+"once": true,
+"cond": [
+"killed=dealer"
+],
+"say": [
+"I had your weapon priced for resale.",
+"Keep it."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_quill",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=quill"
+],
+"say": [
+"I pulled eleven quills out of your coat.",
+"Put the shot ward up when its back rises. Not when it lands."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_charger",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=charger"
+],
+"say": [
+"The big one cannot turn. You can. Consider it."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_twohead",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=twohead"
+],
+"say": [
+"Two heads, one fire. It came up out of the throat and you stood there.",
+"Spell ward. It is the violet one."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_headsman",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=headsman"
+],
+"say": [
+"The Headsman takes one good swing. He only ever needed one."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_butcher",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=butcher"
+],
+"say": [
+"I sharpen for the Butcher as well.",
+"It is only business."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_jailer",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=jailer"
+],
+"say": [
+"The Jailer does not lock people up any more. You will have noticed."
+]
+},
+{
+"who": "vesper",
+"id": "v_k_brute",
+"prio": 60,
+"once": true,
+"cond": [
+"killer=brute"
+],
+"say": [
+"Never stand where the Brute is looking. That is all there is to it."
+]
+},
+{
+"who": "vesper",
+"id": "v_bet_won",
+"prio": 45,
+"once": false,
+"cond": [
+"bet=won"
+],
+"say": [
+"Gault paid you. Spend it here, before he thinks about it."
+]
+},
+{
+"who": "vesper",
+"id": "v_best10",
+"prio": 50,
+"once": true,
+"cond": [
+"best>=10"
+],
+"say": [
+"They ask me what you carry now. I tell them it is for sale after you."
+]
+},
+{
+"who": "vesper",
+"id": "v_story1",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=3"
+],
+"say": [
+"See the gap on the wall? Something hung there once.",
+"Its owner still owes me a visit."
+]
+},
+{
+"who": "vesper",
+"id": "v_story2",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=5",
+"after=v_story1"
+],
+"say": [
+"The one from the gap walked through every room in this house and out again. Eleven times.",
+"Then sat down on that sofa and never picked up a blade again."
+]
+},
+{
+"who": "vesper",
+"id": "v_story3",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=8",
+"after=v_story2"
+],
+"say": [
+"I kept that blade. I do not know why I tell you.",
+"Go. Die usefully."
+]
+},
+{
+"who": "vesper",
+"id": "v_r1",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"Everything on the wall has killed someone. Some of them were holding it."
+]
+},
+{
+"who": "vesper",
+"id": "v_r2",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"Choose. The blade does not mind. I do."
+]
+},
+{
+"who": "vesper",
+"id": "v_r3",
+"prio": 5,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"You left a mark on it. I filed it off. I kept the filings."
+]
+},
+{
+"who": "vesper",
+"id": "v_r4",
+"prio": 5,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"Same again? It was not the weapon."
+]
+},
+{
+"who": "vesper",
+"id": "v_r5",
+"prio": 5,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"You came back on your feet. It ruins my stock."
+]
+},
+{
+"who": "vesper",
+"id": "v_left",
+"prio": 20,
+"once": false,
+"cond": [
+"result=left"
+],
+"say": [
+"You walked out with the purse. Sensible. Sensible people buy sharper steel."
+]
+},
+{
+"who": "vesper",
+"id": "v_r6",
+"prio": 5,
+"once": false,
+"cond": [
+"streak>=3"
+],
+"say": [
+"I have stopped cleaning it between visits."
+]
+},
+{
+"who": "vesper",
+"id": "v_debt",
+"prio": 28,
+"once": true,
+"cond": [
+"visit>=4"
+],
+"say": [
+"I asked what you owe. They showed me the book. They needed two hands to lift it.",
+"Take the good whetstone."
+]
+},
+{
+"who": "gault",
+"id": "g_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"An old debt, in ink. The name under it is yours.",
+"Bet on yourself. Nobody else has."
+]
+},
+{
+"who": "gault",
+"id": "g_second",
+"prio": 42,
+"once": true,
+"cond": [
+"visit=2"
+],
+"say": [
+"They ask how long you will last. I sell them the answer.",
+"You were very good for business."
+]
+},
+{
+"who": "gault",
+"id": "g_debt",
+"prio": 32,
+"once": true,
+"cond": [
+"visit>=3"
+],
+"say": [
+"Dying does not clear it. People try that first.",
+"Win bets. It is slower, and it works."
+]
+},
+{
+"who": "gault",
+"id": "g_slot",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=slot"
+],
+"say": [
+"That machine earned more than the bar.",
+"You have cost me. I find I respect that."
+]
+},
+{
+"who": "gault",
+"id": "g_twins",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=twins"
+],
+"say": [
+"I had the Twins at nine to one. The room is very quiet upstairs."
+]
+},
+{
+"who": "gault",
+"id": "g_dealer",
+"prio": 95,
+"once": true,
+"cond": [
+"killed=dealer"
+],
+"say": [
+"There are no odds for this.",
+"He will be back at his table tomorrow. So will you."
+]
+},
+{
+"who": "gault",
+"id": "g_bet_won3",
+"prio": 65,
+"once": true,
+"cond": [
+"betstreak>=3"
+],
+"say": [
+"Three bets, three times paid.",
+"I have raised your odds. Take it as a compliment. Then take it as a warning."
+]
+},
+{
+"who": "gault",
+"id": "g_bet_won",
+"prio": 50,
+"once": false,
+"cond": [
+"bet=won"
+],
+"say": [
+"You said you would, and you did. Here. Count it."
+]
+},
+{
+"who": "gault",
+"id": "g_bet_won_dead",
+"prio": 55,
+"once": false,
+"cond": [
+"bet=won",
+"result=lost"
+],
+"say": [
+"You died, and you still won the bet.",
+"I will be reading my own rules tonight."
+]
+},
+{
+"who": "gault",
+"id": "g_bet_lost",
+"prio": 50,
+"once": false,
+"cond": [
+"bet=lost"
+],
+"say": [
+"You bet on yourself. One of you was wrong."
+]
+},
+{
+"who": "gault",
+"id": "g_bet_lost2",
+"prio": 52,
+"once": false,
+"cond": [
+"bet=lost",
+"betstreak<=-2"
+],
+"say": [
+"Again? I am not laughing. I am counting."
+]
+},
+{
+"who": "gault",
+"id": "g_record",
+"prio": 48,
+"once": false,
+"cond": [
+"record=1"
+],
+"say": [
+"Further than last time. I have moved your line.",
+"The room bet against you anyway."
+]
+},
+{
+"who": "gault",
+"id": "g_near",
+"prio": 49,
+"once": true,
+"cond": [
+"gap<=1",
+"best>=5",
+"record=0"
+],
+"say": [
+"One room short of your best. The whole balcony stood up.",
+"Then they sat down."
+]
+},
+{
+"who": "gault",
+"id": "g_early",
+"prio": 44,
+"once": false,
+"cond": [
+"result=lost",
+"wave<=2"
+],
+"say": [
+"Two minutes. Some of them had not found their seats."
+]
+},
+{
+"who": "gault",
+"id": "g_story1",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=4"
+],
+"say": [
+"Everyone in this room owes the house. Even I do.",
+"I bet on a woman once. She stopped fighting before I could collect."
+]
+},
+{
+"who": "gault",
+"id": "g_story2",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=7",
+"after=g_story1"
+],
+"say": [
+"She is still here. Look up, to your right.",
+"Do not say I sent you."
+]
+},
+{
+"who": "gault",
+"id": "g_story3",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=10",
+"after=g_story2"
+],
+"say": [
+"Your debt and mine are on the same page. Win, and we both walk out.",
+"I would not have told you that on the first night."
+]
+},
+{
+"who": "gault",
+"id": "g_r1",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"I only take bets on what your hands can do. Luck is for the balcony."
+]
+},
+{
+"who": "gault",
+"id": "g_r2",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"Say what you will do in there. Then do it. That is the entire trade."
+]
+},
+{
+"who": "gault",
+"id": "g_r3",
+"prio": 5,
+"once": false,
+"cond": [
+"bet=none"
+],
+"say": [
+"No bet last time. The room thought you were afraid."
+]
+},
+{
+"who": "gault",
+"id": "g_r4",
+"prio": 5,
+"once": false,
+"cond": [
+"streak>=3"
+],
+"say": [
+"The odds on you are lovely. For everyone else."
+]
+},
+{
+"who": "gault",
+"id": "g_r5",
+"prio": 5,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"You made some people poor tonight. They are behind you."
+]
+},
+{
+"who": "gault",
+"id": "g_left",
+"prio": 46,
+"once": false,
+"cond": [
+"result=left"
+],
+"say": [
+"You took the money and left them wanting.",
+"I could learn to dislike you."
+]
+},
+{
+"who": "gault",
+"id": "g_rich",
+"prio": 47,
+"once": true,
+"cond": [
+"chips>=600"
+],
+"say": [
+"Your pile is taller than mine tonight. People have started to look at it."
+]
+},
+{
+"who": "sable",
+"id": "s_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"Do not watch their hands. Watch the floor. It burns where they are about to strike."
+]
+},
+{
+"who": "sable",
+"id": "s_k_pit",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=small"
+],
+"say": [
+"It crouches, then it leaps. The ward goes up on the crouch."
+]
+},
+{
+"who": "sable",
+"id": "s_k_quill",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=quill"
+],
+"say": [
+"A line on the floor, then the quills. Shot ward on the line.",
+"Then walk at it. It hates that."
+]
+},
+{
+"who": "sable",
+"id": "s_k_charger",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=charger"
+],
+"say": [
+"It runs straight and it cannot stop. Step aside late. Late is safer than early."
+]
+},
+{
+"who": "sable",
+"id": "s_k_twohead",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=twohead"
+],
+"say": [
+"When its throat glows, spell ward. It has nothing else.",
+"Up close it only backs away."
+]
+},
+{
+"who": "sable",
+"id": "s_k_brute",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=brute"
+],
+"say": [
+"His chain reaches further than you can run. Ward it. Do not flee it."
+]
+},
+{
+"who": "sable",
+"id": "s_k_headsman",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=headsman"
+],
+"say": [
+"Everyone runs from the axe. Absorb the swing.",
+"But when the circle burns red, no ward will hold. Then you move."
+]
+},
+{
+"who": "sable",
+"id": "s_k_butcher",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=butcher"
+],
+"say": [
+"Two cuts you can ward, and one you cannot. The red circle tells you which."
+]
+},
+{
+"who": "sable",
+"id": "s_k_jailer",
+"prio": 60,
+"once": false,
+"cond": [
+"killer=jailer"
+],
+"say": [
+"Red circle, no ward. Step out of it, then step back in while his arms are still down."
+]
+},
+{
+"who": "sable",
+"id": "s_k_slot",
+"prio": 75,
+"once": false,
+"cond": [
+"killer=slot"
+],
+"say": [
+"It has three tricks and it is proud of all of them. Strike, shot, and the red circle.",
+"When it jams, that is your money."
+]
+},
+{
+"who": "sable",
+"id": "s_k_twins",
+"prio": 75,
+"once": false,
+"cond": [
+"killer=twins"
+],
+"say": [
+"They take turns. While one fights, the other rests.",
+"Do not spend your charge on the one who is leaving."
+]
+},
+{
+"who": "sable",
+"id": "s_k_dealer",
+"prio": 75,
+"once": false,
+"cond": [
+"killer=dealer"
+],
+"say": [
+"He throws three cards, one after another. Hold the shot ward until the third.",
+"And when the whole floor lights up, there is nowhere to stand. Spell ward."
+]
+},
+{
+"who": "sable",
+"id": "s_held",
+"prio": 70,
+"once": true,
+"cond": [
+"held>=60"
+],
+"say": [
+"You held a full charge and died with it. Everyone saves it for later.",
+"There is no later in there."
+]
+},
+{
+"who": "sable",
+"id": "s_slot",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=slot"
+],
+"say": [
+"So the machine is dead. Next they send you two of something.",
+"Bring more than one answer."
+]
+},
+{
+"who": "sable",
+"id": "s_twins",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=twins"
+],
+"say": [
+"Now he will sit down across from you himself.",
+"I stood where you stand. I chose to sit down."
+]
+},
+{
+"who": "sable",
+"id": "s_dealer",
+"prio": 95,
+"once": true,
+"cond": [
+"killed=dealer"
+],
+"say": [
+"You did what I would not.",
+"Come and sit with me sometime. The view is worse than you think."
+]
+},
+{
+"who": "sable",
+"id": "s_story1",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=5"
+],
+"say": [
+"Eleven times I walked out of there.",
+"On the twelfth night I heard the doors close behind me and I understood they were not for keeping people out."
+]
+},
+{
+"who": "sable",
+"id": "s_story2",
+"prio": 30,
+"once": true,
+"cond": [
+"visit>=9",
+"after=s_story1"
+],
+"say": [
+"Vesper still has my blade. He thinks I do not know."
+]
+},
+{
+"who": "sable",
+"id": "s_r1",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"Release it early. A charge you spend is worth two you die with."
+]
+},
+{
+"who": "sable",
+"id": "s_r2",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"In the card hall the water comes in from the left. Get a table between you and it, or roll through."
+]
+},
+{
+"who": "sable",
+"id": "s_r3",
+"prio": 5,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"Do not bow to them. It teaches them you want something."
+]
+},
+{
+"who": "sable",
+"id": "s_left",
+"prio": 20,
+"once": false,
+"cond": [
+"result=left"
+],
+"say": [
+"Leaving is a skill. The house hopes you never learn it."
+]
+},
+{
+"who": "sable",
+"id": "s_r4",
+"prio": 5,
+"once": false,
+"cond": [
+"streak>=3"
+],
+"say": [
+"You are fighting the last one that killed you. The next one knows that."
+]
+},
+{
+"who": "sofa",
+"id": "c_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"C: Is that the one who owes?",
+"R: They all owe. Do not learn the name."
+]
+},
+{
+"who": "sofa",
+"id": "c_second",
+"prio": 42,
+"once": true,
+"cond": [
+"visit=2"
+],
+"say": [
+"R: It got up again.",
+"C: They all get up. Watch what it does next."
+]
+},
+{
+"who": "sofa",
+"id": "c_slot",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=slot"
+],
+"say": [
+"C: I had a fortune in that machine.",
+"R: You had a habit."
+]
+},
+{
+"who": "sofa",
+"id": "c_twins",
+"prio": 85,
+"once": true,
+"cond": [
+"killed=twins"
+],
+"say": [
+"R: We should leave.",
+"C: Nobody has ever asked to leave. I would not be the first."
+]
+},
+{
+"who": "sofa",
+"id": "c_dealer",
+"prio": 95,
+"once": true,
+"cond": [
+"killed=dealer"
+],
+"say": [
+"C: Do not look at it.",
+"R: It is looking at us."
+]
+},
+{
+"who": "sofa",
+"id": "c_early",
+"prio": 45,
+"once": false,
+"cond": [
+"result=lost",
+"wave<=3"
+],
+"say": [
+"C: Already?",
+"R: My glass is still full."
+]
+},
+{
+"who": "sofa",
+"id": "c_record",
+"prio": 50,
+"once": false,
+"cond": [
+"record=1"
+],
+"say": [
+"R: It lasted longer.",
+"C: Then we were wrong about it. I dislike that."
+]
+},
+{
+"who": "sofa",
+"id": "c_betwon",
+"prio": 48,
+"once": false,
+"cond": [
+"bet=won"
+],
+"say": [
+"C: Gault paid out. I saw his hand shake."
+]
+},
+{
+"who": "sofa",
+"id": "c_streak",
+"prio": 46,
+"once": true,
+"cond": [
+"streak>=4"
+],
+"say": [
+"R: Why does it keep going back in?",
+"C: Why do we keep watching?"
+]
+},
+{
+"who": "sofa",
+"id": "c_best10",
+"prio": 55,
+"once": true,
+"cond": [
+"best>=10"
+],
+"say": [
+"C: Lower your voice.",
+"R: You said it was meat.",
+"C: Lower your voice."
+]
+},
+{
+"who": "sofa",
+"id": "c_r1",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"R: Which one are you hoping for?",
+"C: The big one. It takes its time."
+]
+},
+{
+"who": "sofa",
+"id": "c_r2",
+"prio": 5,
+"once": false,
+"cond": [
+"result=lost"
+],
+"say": [
+"C: Did you see its face when the doors opened?",
+"R: Did you see it when they closed?"
+]
+},
+{
+"who": "sofa",
+"id": "c_r3",
+"prio": 5,
+"once": false,
+"cond": [
+"result=won"
+],
+"say": [
+"R: It is bleeding on the carpet.",
+"C: Good. I paid for this side."
+]
+},
+{
+"who": "sofa",
+"id": "c_left",
+"prio": 20,
+"once": false,
+"cond": [
+"result=left"
+],
+"say": [
+"C: It just left. In the middle of it.",
+"R: Can it do that?"
+]
+},
+{
+"who": "sofa",
+"id": "c_r4",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"C: They bring them in through that same door, every night.",
+"R: And who comes out?"
+]
+},
+{
+"who": "doors",
+"id": "d_first",
+"prio": 90,
+"once": true,
+"cond": [
+"visit=1"
+],
+"say": [
+"Nobody opens them for you. You walk, and they move."
+]
+},
+{
+"who": "doors",
+"id": "d_hall",
+"prio": 50,
+"once": true,
+"cond": [
+"visit=2"
+],
+"say": [
+"Water, behind the doors. Somebody flooded the card hall, and nobody stopped dealing."
+]
+},
+{
+"who": "doors",
+"id": "d_bet",
+"prio": 40,
+"once": false,
+"cond": [
+"placed=1"
+],
+"say": [
+"The whole room heard what you promised."
+]
+},
+{
+"who": "doors",
+"id": "d_dealer",
+"prio": 60,
+"once": false,
+"cond": [
+"stage>=4"
+],
+"say": [
+"He holds the door himself tonight."
+]
+},
+{
+"who": "doors",
+"id": "d_guard",
+"prio": 30,
+"once": false,
+"cond": [
+"stage>=1"
+],
+"say": [
+"The guards step aside. They do not step back."
+]
+},
+{
+"who": "doors",
+"id": "d_streak",
+"prio": 35,
+"once": false,
+"cond": [
+"streak>=3"
+],
+"say": [
+"Behind you, someone is already saying your name in the past tense."
+]
+},
+{
+"who": "doors",
+"id": "d_r1",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"The noise in there drops. They have heard the hinges."
+]
+},
+{
+"who": "doors",
+"id": "d_r2",
+"prio": 5,
+"once": false,
+"cond": [],
+"say": [
+"Last chance to turn round. You would still owe them."
+]
+}
+]
